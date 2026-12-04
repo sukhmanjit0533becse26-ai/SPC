@@ -1,0 +1,28 @@
+/*
+Aim: Descending Ascending Palindromic Number Triangle
+A mathematical pattern generator needs to produce a number triangle in which every row
+forms a palindrome.
+Write a C program that accepts a positive integer N and prints N rows.
+For each row i, print integers from i down to 1, followed by integers from 2 up to i. Do not
+print spaces between the numbers.
+For example, row 4 must contain 4321234.
+*/
+
+#include <stdio.h>
+
+int main() {
+    int N;
+    if (scanf("%d", &N) != 1) {
+        return 0;
+    }
+    for (int i = 1; i <= N; i++) {
+        for (int j = i; j >= 1; j--) {
+            printf("%d", j);
+        }
+        for (int j = 2; j <= i; j++) {
+            printf("%d", j);
+        }
+        printf("\n");
+    }
+    return 0;
+}
